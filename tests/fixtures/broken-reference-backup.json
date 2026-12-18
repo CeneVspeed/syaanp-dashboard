@@ -1,0 +1,93 @@
+{
+  "app": "ceneboard",
+  "kind": "backup",
+  "schemaVersion": 1,
+  "exportedAt": "2026-01-01T09:00:00.000Z",
+  "data": {
+    "tasks": [
+      {
+        "id": "fx-task-1",
+        "title": "Fixture task 1",
+        "notes": "Synthetic.",
+        "completed": false,
+        "isToday": true,
+        "priority": "medium",
+        "estimate": "30m",
+        "dueLabel": "Upcoming",
+        "createdAt": "2026-01-01T09:00:00.000Z",
+        "projectId": "missing-project"
+      },
+      {
+        "id": "fx-task-2",
+        "title": "Fixture task 2",
+        "notes": "Synthetic.",
+        "completed": true,
+        "isToday": false,
+        "priority": "medium",
+        "estimate": "30m",
+        "dueLabel": "Upcoming",
+        "createdAt": "2026-01-01T09:00:00.000Z",
+        "researchId": "fx-res-1"
+      },
+      {
+        "id": "fx-task-3",
+        "title": "Fixture task 3",
+        "notes": "Synthetic.",
+        "completed": true,
+        "isToday": true,
+        "priority": "medium",
+        "estimate": "30m",
+        "dueLabel": "Upcoming",
+        "createdAt": "2026-01-01T09:00:00.000Z",
+        "projectId": "fx-proj-1",
+        "researchId": "fx-res-1"
+      },
+      {
+        "id": "fx-task-4",
+        "title": "Fixture task 4",
+        "notes": "Synthetic.",
+        "completed": false,
+        "isToday": false,
+        "priority": "medium",
+        "estimate": "30m",
+        "dueLabel": "Upcoming",
+        "createdAt": "2026-01-01T09:00:00.000Z"
+      }
+    ],
+    "projects": [
+      {
+        "id": "fx-proj-1",
+        "title": "Fixture Project",
+        "subtitle": "Synthetic",
+        "description": "Synthetic test project.",
+        "status": "Active",
+        "accentColor": "#10B981",
+        "coverVariant": "wave",
+        "targetDate": "Jan 30",
+        "deliverables": [
+          "Spec"
+        ]
+      }
+    ],
+    "researchTopics": [
+      {
+        "id": "fx-res-1",
+        "title": "Fixture Research",
+        "domain": "Testing",
+        "summary": "Synthetic topic.",
+        "keyQuestion": "Does import work?",
+        "status": "Exploring",
+        "accentColor": "#8B5CF6",
+        "coverVariant": "matrix",
+        "sourcesCount": 2,
+        "lastUpdated": "Today",
+        "findings": [
+          "One"
+        ]
+      }
+    ],
+    "preferences": {
+      "compactDensity": false
+    }
+  }
+}

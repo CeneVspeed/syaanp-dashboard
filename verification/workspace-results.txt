@@ -1,0 +1,81 @@
+PASS empty start: empty-workspace-state shown
+PASS empty start: no sections, no tasks
+PASS empty start: wizard button highlighted with "Start Here"
+PASS empty start: shelf bar present with All Sections pill
+PASS empty start: Cols selector default 2
+PASS empty start: nothing written to storage yet
+PASS nav menu opens on hover with Add Section, Add Item, Add Task in order — Add SectionCreate a custom collection & fields | Add ItemAdd an entry to a section | Add TaskCreate a task with ETA & deadline
+PASS nav menu: Add Section opens the Section Settings modal as "Create New Section"
+PASS nav menu trigger click goes straight to Add New Task
+PASS Add Item with no sections shows "No Sections Exist Yet"
+PASS "+ Add Section Now" opens Section Settings
+PASS wizard: Tasks toggle starts as "Hide Tasks"
+PASS wizard: presets and Enter-added custom section appear as chips — chips=3
+PASS wizard: chip delete removes the section
+PASS wizard: Tasks toggle flips to "Show Tasks"
+PASS wizard: apply creates 3 section panels
+PASS wizard: toast "Workspace setup applied."
+PASS toast auto-dismisses at about 3.2s total — remaining 3329ms after appearing
+PASS wizard: empty state and Start Here highlight are gone
+PASS wizard: shelf pills for each section
+PASS storage: schemaVersion 3 written after first change
+PASS section settings: header "Section Settings: Books Read"
+PASS section settings: 12 colour circles + 1 wheel
+PASS section settings: Delete Section button shown for existing section
+PASS section settings: down arrow reorders fields — Rating,Author,Finished Date,Review & Main Note
+PASS section settings: up arrow restores order
+PASS section settings: dragging a field row reorders fields — Rating,Finished Date,Author,Review & Main Note
+PASS section settings: add then remove a field
+PASS section settings: toast "Saved section"
+PASS section settings: colour and field order persisted
+PASS dismissal guard: Escape with edits shows unsaved prompt
+PASS dismissal guard: Escape on the prompt keeps editing
+PASS dismissal guard: Discard closes without saving
+PASS quick add item: header says "Add Book to Books Read"
+PASS quick add item: section selector shown (more than one section)
+PASS quick add item: toast and tile
+PASS quick add item: select field defaults to its first option — {"rating":"5/5 ★"}
+PASS quick add task: ETA defaults to 0h 45m
+PASS quick add task: Pin to Today checked by default
+PASS cascading linker: link chip appears
+PASS quick add task: stored with 1h 30m, deadline, link, default notes — {"id":"task-b4668fcb-0864-4514-889a-36c722cd26d0","title":"Synthetic cascade task","notes":"","completed":false,"isToday":true,"priority":"medium","estimate":"1h 30m","dueDate":"2026-11-05","dueLabel":"2026-11-05","userCreated":true,"links":{"sec-cc215ef5-bba4-41bf-aef0-f103efbcda08":"item-0846dd8f-2ba2-4813-b370-edaf37347e22"}}
+PASS quick add task: toast
+PASS task row: deadline text sits next to the star
+PASS seeded: 3 sections, tiles and tasks load from storage
+PASS hover boxes: left shows short note
+PASS hover boxes: right lists linked tasks sorted by closest deadline — Early taskOverdue · 2026-11-01 | Late taskOverdue · 2026-11-03
+PASS section flip: linked-task list replaces tiles
+PASS section flip: flips back to tiles
+PASS Cols selector: 3 columns gives 1 row, 1 column gives 3 rows — 1/3
+PASS Cols selector persisted as preference
+PASS shelf pill: selecting one section shows only it
+PASS shelf pill: multi-select shows two sections
+PASS shelf pill: All Sections restores everything
+PASS reset sizes: toast
+PASS resize: dragging narrows panel A and widens its row partner B — A 709->570, B 709->848
+PASS resize: new sizes saved to storage
+PASS section exchange: dragging the grip swaps two sections — section-panel-sec-pcs,section-panel-sec-books,section-panel-sec-rs
+PASS section exchange: toast — Workspace UpdatedExchanged "Books Read" and "PCs Built" in the grid.✕
+PASS Hide Tasks removes the task panels
+PASS Show Tasks restores the task panels
+PASS Today panel shows the 2 pinned tasks — 2
+PASS Today filters: Done shows no pinned tasks
+PASS search: filters tiles and tasks
+PASS inspector: quick deadline saves immediately
+PASS inspector: linking saves immediately with toast "Updated task link."
+PASS inspector: closing task edit with changes asks first
+PASS inspector: "Save & close" saves the edit
+PASS inspector: empty title shows an error and keeps editing
+PASS inspector: no prompt when nothing changed from the start values
+PASS item edit: title saved, short note synced to main note — {"id":"it-b2","sectionId":"sec-books","title":"Synthetic Book Two Edited","accentColor":"#3B82F6","coverVariant":"wave","values":{"author":"B. Writer","status":"Reading","notes":"Main note two"},"shortNote":"Main note two","syncShortNoteWithMain":true,"userCreated":true}
+PASS item edit: toast "Item updated."
+PASS expanded section: title and 3-column tile grid
+PASS expanded view closes when a child modal opens
+PASS expanded Today: heading
+PASS delete item: confirm text mentions unlinking
+PASS delete item: item gone, its tasks kept and unlinked
+PASS delete section: section removed, tasks kept
+PASS delete section: toast
+PASS no unexpected console errors
+
+79/79 checks passed

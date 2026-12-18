@@ -1,0 +1,30 @@
+PASS persistence: change is written to storage with schema 3
+PASS persistence: change survives a reload
+PASS persistence: revision does not drop after reload
+PASS persistence: Cols and Hide Tasks survive a reload
+PASS export: backup file has app, kind, schemaVersion 3 and all data — v3
+PASS export: file name looks like a dated backup — ceneboard-backup-2026-12-21_16-19-16.json
+PASS migration: version 1 storage opens with its sections and tasks visible
+PASS migration: projects and research become sections — ⠿Projects1↔ 50% · ↕  | ⠿Research1↔ 50% · ↕ 
+PASS migration: re-saved as schema 3 — v1->3
+PASS migration: task links survive — 3/3
+PASS import: review shows Current vs Backup and the replace warning
+PASS import: older-format backup shows the migration note
+PASS import: review alone changes nothing
+PASS import: cancel leaves data untouched
+PASS import: invalid fields file is rejected with "Nothing was changed"
+PASS import: invalid fields leaves stored data untouched
+PASS import: broken references file is rejected with "Nothing was changed"
+PASS import: broken references leaves stored data untouched
+PASS import: not JSON file is rejected with "Nothing was changed"
+PASS import: not JSON leaves stored data untouched
+PASS import: newer schema file is rejected with "Nothing was changed"
+PASS import: newer schema leaves stored data untouched
+PASS import: Replace data converts to schema 3 and replaces everything
+PASS import: replaced data survives a reload
+PASS newer data: banner says it was saved by a newer version
+PASS newer data: stored value is never overwritten
+PASS cross-tab: a change in one tab is picked up by the other tab — rows in tab A: 1
+PASS no unexpected console errors
+
+28/28 checks passed

@@ -1,0 +1,49 @@
+PASS #19 onboarding: color swatch click alone does not trigger unsaved guard
+PASS #11 onboarding: deselected preset reverts to "+" and count drops to 0 — + Books Read | Selected Workspace Sections (0)
+PASS #18 onboarding: case-duplicate custom section is deduplicated
+PASS #6 section settings: empty title shows inline role="alert"
+PASS #9 section settings: Enter in field label input does not submit modal
+PASS #14 section settings: empty field label rejected with alert
+PASS #8 hexToRgba: #000000 preserves 0, 0, 0 channels — rgba(0, 0, 0, 0.46)
+PASS #12 quick add: accent color input clears cleanly
+PASS #5 quick add: new select field saves "Active" matching displayed default — {"status":"Planned","field_5cdfe011_8f4f_4962_acd8_3d55ec8bdabf":"Active"}
+PASS Phase 1.5: deleting field prunes orphaned item.values key — {"status":"Planned"}
+PASS #13 global search: matches item shortNote
+PASS #4 unsaved guard: opens on Escape
+PASS #4 & #16: Enter saves unsaved modal and persists icon + accentColor — {"id":"it-b1","sectionId":"sec-books","title":"Book One Via Enter","accentColor":"#EC4899","coverVariant":"orbit","icon":"rocket","values":{"author":"A. Writer","status":"Read","notes":"Main note one"},"shortNote":"First hover note","syncShortNoteWithMain":false,"userCreated":true}
+PASS #17 a11y: Tab focus stays trapped inside modal
+PASS #10 quick add task: metadata edit triggers unsaved guard
+PASS #10 quick add item: shortNote edit triggers unsaved guard
+PASS #15 delete task: opens ConfirmDelete modal instead of immediate delete
+PASS #15 delete task: confirming removes task
+PASS #3 stale link filter: resets to "all" and shows remaining tasks after deleting filtered section — filter=all, count=3
+PASS #7 schema validation: rejects reserved ID, empty title, and impossible date — Section #1: "panel-today" is a reserved panel id.Section #1: "title" must not be empty.Item #1: "title" must not be empty.Task #1: "dueDate" must be empty or a valid YYYY-MM-DD date.Nothing was changed.
+PASS #1 critical: legacy v1 project/research ID collision deduplicates and reloads cleanly without corruption — {"sec-projects":"shared-1","sec-research":"shared-1-research"}
+PASS Patch #2 a11y: Enter on focused ItemTile opens Inspector
+PASS Patch #2 UX: Inspector + Add Linked Task opens Quick Add with pre-filled link
+PASS Patch #2 a11y: Enter on focused TaskRow opens Inspector
+PASS Patch #2 UX: Save changes closes Inspector drawer
+PASS Patch #2 UX: Today + Task opens Quick Add pinned to Today
+PASS Patch #2 UX: All Tasks + Task opens Quick Add unpinned
+PASS Patch #2 shortcuts: "/" focuses global search
+PASS Patch #2 shortcuts: "n" opens Quick Add Task
+PASS Patch #2 UX: delete toast exposes Undo action
+PASS Patch #2 UX: clicking Undo restores deleted task
+PASS Patch #2 validation: duplicate section title rejected
+PASS Patch #2 validation: duplicate field label rejected
+PASS Patch #2 schema: URL field type persists cleanly
+PASS Patch #2 ExpandedModal: local search filters tiles
+PASS Patch #2 ExpandedModal: sort Z-A reorders tiles — Synthetic Book TwoReadingAuthorB. Writer0 linked tasks0/0 done
+PASS Patch #2 Settings: Reset workspace opens ConfirmDelete modal
+PASS Patch #2 Settings: confirming Reset clears workspace
+PASS Patch #2 layout 1024x768: Inspector Save footer stays inside viewport — {"x":899.96875,"y":720,"width":104.03125,"height":32}
+PASS Patch #2 layout 390x844: zero horizontal page overflow on mobile — overflow=0px
+PASS Patch #3 hover portal: renders on document.body with position:fixed z>=80 and within viewport bounds — {"parentTag":"BODY","position":"fixed","zIndex":80,"right":375,"bottom":479.5,"vw":1440,"vh":900}
+PASS Patch #3 hover overdue: shows "Overdue · " prefix matching TaskRow — Overdue · 2024-01-15
+PASS Patch #4 card design: icon badge, status pill, and task progress bar render cleanly
+PASS Patch #3 QuickAddNavMenu: Escape closes menu even while pointer stays hovered
+PASS Patch #3 tablet 768x1024: Cols selector hidden when grid collapses to 1 column
+PASS Patch #3 mobile 390x844: split chevron and Settings touch targets >= 36px — {"chevBox":{"x":214.046875,"y":39,"width":36,"height":36},"settingsBox":{"x":257.046875,"y":39,"width":36,"height":36}}
+PASS no unexpected console errors
+
+47/47 checks passed
