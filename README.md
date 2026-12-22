@@ -1,6 +1,6 @@
-# CeneBOARD: Personal Task, Project & Research Workspace
+# CeneBOARD: Personal Workspace for Custom Collections & Tasks
 
-A dark, fluid dashboard for your own sections (Projects, Books Read, PCs Built, Research or anything you define), their items and your tasks, built with **React 18**, **TypeScript**, **Tailwind CSS 3** and **Vite 6**. It runs on your own computer only: there's no server-side storage, account, cloud service, AI integration or telemetry (when online, `index.html` loads Inter and JetBrains Mono from Google Fonts with local system fallbacks).
+A fluid, customizable personal workspace for organizing your own custom collections, their items, and your daily tasks, built with **React 18**, **TypeScript**, **Tailwind CSS 3** and **Vite 6**. It runs completely offline on your own computer: there's no server-side storage, account, cloud service, AI integration or telemetry.
 
 > **Status:** v3.0.0 (hardened v2.6 workspace design: 20 bug fixes, O(1) lookup indexes, companion revision key, and full Schema v3 backup compatibility; December 2026). Your data is saved automatically in this browser's localStorage. **localStorage isn't a backup, isn't encrypted and doesn't sync.** Export a backup regularly (see [Backups](#backups-export-and-import)).
 
